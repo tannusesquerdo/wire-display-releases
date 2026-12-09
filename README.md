@@ -12,7 +12,7 @@ Apple's Target Display Mode never worked on 5K iMacs. WireDisplay brings it back
 - **The iMac stays a Mac:** disconnect and it's a normal computer again
 - **Updates itself**
 
-[Website](https://wiredisplay.tannus.dev) · [Guides](https://wiredisplay.tannus.dev/guides/) · [Release notes](https://github.com/tannusesquerdo/wire-display-releases/releases)
+[Website](https://wiredisplay.app) · [Guides](https://wiredisplay.app/guides/) · [Release notes](https://github.com/tannusesquerdo/wire-display-releases/releases)
 
 ## Download
 
@@ -28,7 +28,7 @@ Both are signed and notarized by Apple.
 ## Requirements
 
 - **Main Mac:** macOS 14 Sonoma or later. Apple silicon recommended.
-- **iMac:** a 27-inch Retina 5K iMac from Late 2015 to 2020, on macOS 12 Monterey or later. [Which iMacs work](https://wiredisplay.tannus.dev/guides/)
+- **iMac:** a 27-inch Retina 5K iMac from Late 2015 to 2020, on macOS 12 Monterey or later. [Which iMacs work](https://wiredisplay.app/guides/)
 - **Cable:** Thunderbolt 3 or 4 between the two Macs (Late 2015 iMacs need Apple's Thunderbolt 3 to Thunderbolt 2 Adapter), or Ethernet.
 
 ## Setup
@@ -40,11 +40,11 @@ Both are signed and notarized by Apple.
 
 ## Price
 
-Free for 14 days, no account needed. Then a one-time licence for 2 Macs: [buy a licence](https://wiredisplay.tannus.dev/#pricing). The receiver is always free.
+Free for 14 days, no account needed. Then a one-time licence for 2 Macs: [buy a licence](https://wiredisplay.app/#pricing). The receiver is always free.
 
 ## Support
 
-Email [support@tannus.dev](mailto:support@tannus.dev). Privacy details are on [the website](https://wiredisplay.tannus.dev/#privacy).
+Email [support@tannus.dev](mailto:support@tannus.dev). Privacy details are on [the website](https://wiredisplay.app/#privacy).
 
 ---
 
