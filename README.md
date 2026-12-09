@@ -1,5 +1,7 @@
 # WireDisplay
 
+![WireDisplay: your 5K iMac, back to work as a display](assets/banner.png)
+
 **Use a 5K iMac as a monitor for your Mac, over one Thunderbolt cable.**
 
 Apple's Target Display Mode never worked on 5K iMacs. WireDisplay brings it back: connect your Mac to the iMac with a cable, click Connect, and the iMac shows up in System Settings › Displays like any other monitor. Extend, mirror, or make it your main display.
