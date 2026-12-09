@@ -44,7 +44,7 @@ Free for 14 days, no account needed. Then a one-time licence for 2 Macs: [buy a 
 
 ## Support
 
-Email [support@tannus.dev](mailto:support@tannus.dev). Privacy details are on [the website](https://wiredisplay.app/#privacy).
+Email [support@wiredisplay.app](mailto:support@wiredisplay.app). Privacy details are on [the website](https://wiredisplay.app/#privacy).
 
 ---
 
