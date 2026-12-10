@@ -2,7 +2,7 @@
 
 ![WireDisplay: your iMac, back to work as a display](assets/banner.png)
 
-**Use an iMac as a monitor for your Mac, over one Thunderbolt cable.**
+**Use an iMac as a monitor for your Mac, over one cable.**
 
 Apple's Target Display Mode doesn't work on iMacs made since 2014. WireDisplay brings it back: connect your Mac to the iMac with a cable, click Connect, and the iMac shows up in System Settings › Displays like any other monitor. Extend, mirror, or make it your main display.
 
@@ -29,7 +29,7 @@ Both are signed and notarized by Apple.
 
 - **Main Mac:** macOS 14 Sonoma or later. Apple silicon recommended.
 - **iMac:** a 27-inch 5K iMac from Late 2015 to 2020, or a 21.5-inch 4K iMac from Late 2015 on (not tested yet), on macOS 12 Monterey or later. [Which iMacs work](https://wiredisplay.app/guides/)
-- **Cable:** Thunderbolt 3 or 4 between the two Macs (Late 2015 iMacs need Apple's Thunderbolt 3 to Thunderbolt 2 Adapter), or Ethernet.
+- **Cable:** Thunderbolt 3 or 4, or USB-C marked USB4 or 40 Gb/s, between the two Macs (Late 2015 iMacs need Apple's Thunderbolt 3 to Thunderbolt 2 Adapter), or Ethernet.
 
 ## Setup
 
