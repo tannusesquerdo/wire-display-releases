@@ -1,10 +1,10 @@
 # WireDisplay
 
-![WireDisplay: your 5K iMac, back to work as a display](assets/banner.png)
+![WireDisplay: your iMac, back to work as a display](assets/banner.png)
 
-**Use a 5K iMac as a monitor for your Mac, over one Thunderbolt cable.**
+**Use an iMac as a monitor for your Mac, over one Thunderbolt cable.**
 
-Apple's Target Display Mode never worked on 5K iMacs. WireDisplay brings it back: connect your Mac to the iMac with a cable, click Connect, and the iMac shows up in System Settings › Displays like any other monitor. Extend, mirror, or make it your main display.
+Apple's Target Display Mode doesn't work on iMacs made since 2014. WireDisplay brings it back: connect your Mac to the iMac with a cable, click Connect, and the iMac shows up in System Settings › Displays like any other monitor. Extend, mirror, or make it your main display.
 
 - **About 20–25 ms delay at up to 60 fps**, in 10-bit Display P3 colour on 2017 and later iMacs
 - **The iMac's speakers, microphone and camera** work from your Mac
@@ -28,7 +28,7 @@ Both are signed and notarized by Apple.
 ## Requirements
 
 - **Main Mac:** macOS 14 Sonoma or later. Apple silicon recommended.
-- **iMac:** a 27-inch Retina 5K iMac from Late 2015 to 2020, on macOS 12 Monterey or later. [Which iMacs work](https://wiredisplay.app/guides/)
+- **iMac:** a 27-inch 5K iMac from Late 2015 to 2020, or a 21.5-inch 4K iMac from Late 2015 on (not tested yet), on macOS 12 Monterey or later. [Which iMacs work](https://wiredisplay.app/guides/)
 - **Cable:** Thunderbolt 3 or 4 between the two Macs (Late 2015 iMacs need Apple's Thunderbolt 3 to Thunderbolt 2 Adapter), or Ethernet.
 
 ## Setup
