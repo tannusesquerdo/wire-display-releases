@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use a 2017 iMac (Retina 5K, 27-inch) as a monitor</title>
+<meta name="description" content="The 2017 27-inch 5K iMac can&#x27;t use Target Display Mode or AirPlay to Mac. Here&#x27;s what does work to use it as a second monitor for a MacBook or Mac mini.">
+<link rel="canonical" href="https://wiredisplay.app/imac-2017-as-monitor/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="WireDisplay">
+<meta property="og:title" content="How to use a 2017 iMac (Retina 5K, 27-inch) as a monitor">
+<meta property="og:description" content="The 2017 27-inch 5K iMac can&#x27;t use Target Display Mode or AirPlay to Mac. Here&#x27;s what does work to use it as a second monitor for a MacBook or Mac mini.">
+<meta property="og:url" content="https://wiredisplay.app/imac-2017-as-monitor/">
+<meta property="og:image" content="https://wiredisplay.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wiredisplay.app/og-image.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0b0f" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to use a 2017 iMac (Retina 5K, 27-inch) as a monitor",
+  "description": "The 2017 27-inch 5K iMac can't use Target Display Mode or AirPlay to Mac. Here's what does work to use it as a second monitor for a MacBook or Mac mini.",
+  "image": "https://wiredisplay.app/og-image.png",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "author": {
+    "@type": "Person",
+    "name": "Tannus Esquerdo"
+  },
+  "mainEntityOfPage": "https://wiredisplay.app/imac-2017-as-monitor/"
+}
+</script>
+<style>
+  /* Links the page depends on. BUY_URL empty: no checkout yet, so the buy buttons say so. */
+  :root {
+    --bg: #ffffff;
+    --bg-alt: #f5f5f7;
+    --text: #1d1d1f;
+    --muted: #6e6e73;
+    /* The cable's signal green. --accent is for text and lines (deep enough to read on white);
+       buttons use --button, the bright cable colour, with dark text. */
+    --accent: #0a7a52;
+    --accent-hover: #086444;
+    --accent-tint: rgba(46, 230, 166, 0.16);
+    --button: #2ee6a6;
+    --button-hover: #6bf0c2;
+    --button-text: #03261a;
+    --line: #d2d2d7;
+    --card: #ffffff;
+    --hero-bg: #0b0b0f;
+    --hero-text: #f5f5f7;
+    --hero-muted: #a1a1a6;
+    --radius: 18px;
+    --max: 1080px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0b0f;
+      --bg-alt: #161618;
+      --text: #f5f5f7;
+      --muted: #a1a1a6;
+      --accent: #2ee6a6;
+      --accent-hover: #6bf0c2;
+      --accent-tint: rgba(46, 230, 166, 0.14);
+      --line: #2c2c2e;
+      --card: #1c1c1e;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  /* Navigation */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(11, 11, 15, 0.82);
+    backdrop-filter: saturate(180%) blur(16px);
+    -webkit-backdrop-filter: saturate(180%) blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  nav .wrap { display: flex; align-items: center; gap: 28px; height: 52px; }
+  nav .brand { color: var(--hero-text); font-weight: 600; display: flex; align-items: center; gap: 8px; }
+  nav .brand:hover { text-decoration: none; }
+  nav .links { display: flex; gap: 22px; margin-left: auto; }
+  nav .links a { color: var(--hero-muted); font-size: 14px; }
+  nav .links a:hover { color: var(--hero-text); text-decoration: none; }
+  nav .cta { font-size: 14px; padding: 6px 14px; }
+  @media (max-width: 720px) { nav .links { display: none; } nav .cta { margin-left: auto; } }
+
+  .button {
+    display: inline-block;
+    background: var(--button);
+    color: var(--button-text);
+    border-radius: 999px;
+    padding: 12px 24px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+  }
+  .button:hover { background: var(--button-hover); text-decoration: none; }
+  .button.secondary { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+  .button.secondary:hover { background: var(--accent-tint); }
+  .button[aria-disabled="true"] { opacity: 0.55; cursor: default; pointer-events: none; }
+
+  /* Hero */
+  .hero {
+    background: radial-gradient(ellipse 80% 60% at 50% 0%, #0b241d 0%, var(--hero-bg) 70%);
+    color: var(--hero-text);
+    text-align: center;
+    padding: 88px 0 72px;
+    overflow: hidden;
+  }
+  .hero .eyebrow { color: #6bf0c2; font-weight: 600; font-size: 15px; letter-spacing: 0.02em; margin: 0 0 14px; }
+  .hero h1 {
+    font-size: clamp(38px, 6.4vw, 72px);
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    margin: 0 auto 20px;
+    max-width: 14ch;
+  }
+  .hero .lede { color: var(--hero-muted); font-size: clamp(18px, 2.2vw, 22px); max-width: 36em; margin: 0 auto 32px; }
+  .hero .actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .hero .button.secondary { color: var(--hero-text); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35); }
+  .hero .button.secondary:hover { background: rgba(255, 255, 255, 0.08); }
+  .hero a:not(.button) { color: #6bf0c2; }
+  .hero .fine { color: var(--hero-muted); font-size: 14px; margin-top: 14px; }
+  .hero svg { display: block; width: min(860px, 100%); height: auto; margin: 56px auto 0; }
+
+  .stats {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+    max-width: 760px; margin: 48px auto 0;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius); overflow: hidden;
+  }
+  .stats div { background: rgba(11, 11, 15, 0.6); padding: 20px 12px; }
+  .stats strong { display: block; font-size: clamp(26px, 4vw, 38px); letter-spacing: -0.02em; color: var(--hero-text); }
+  .stats span { color: var(--hero-muted); font-size: 14px; }
+  .stats-note { color: var(--hero-muted); font-size: 13px; margin-top: 12px; }
+  @media (max-width: 560px) { .stats { grid-template-columns: 1fr; } }
+
+  /* Sections */
+  section { padding: 88px 0; }
+  section.alt { background: var(--bg-alt); }
+  h2 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 14px; }
+  .section-lede { color: var(--muted); font-size: 20px; max-width: 40em; margin: 0 0 44px; }
+  .center { text-align: center; }
+  .center .section-lede { margin-left: auto; margin-right: auto; }
+
+  .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+  .card {
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 28px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 0 0 1px var(--line);
+  }
+  section.alt .card { box-shadow: none; }
+  .card .icon {
+    width: 40px; height: 40px; border-radius: 10px;
+    display: grid; place-items: center;
+    background: var(--accent-tint); color: var(--accent);
+    margin-bottom: 16px;
+  }
+  .card h3 { font-size: 19px; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .card p { color: var(--muted); margin: 0; font-size: 16px; }
+
+  /* Cable vs wireless */
+  .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 720px) { .compare { grid-template-columns: 1fr; } }
+  .compare .card h3 { font-size: 22px; margin-bottom: 14px; }
+  .compare ul { list-style: none; padding: 0; margin: 0; }
+  .compare li { padding: 10px 0 10px 30px; border-top: 1px solid var(--line); position: relative; color: var(--muted); }
+  .compare li:first-child { border-top: none; }
+  .compare li::before { position: absolute; left: 0; top: 10px; font-weight: 700; }
+  .compare .good li::before { content: "✓"; color: #1f9d55; }
+  .compare .meh li::before { content: "–"; color: var(--muted); }
+  section.alt .compare .good { box-shadow: 0 0 0 2px var(--accent); }
+
+  /* Steps */
+  .steps { counter-reset: step; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .steps .card { position: relative; padding-top: 64px; }
+  .steps .card::before {
+    counter-increment: step; content: counter(step);
+    position: absolute; top: 24px; left: 28px;
+    width: 30px; height: 30px; border-radius: 50%;
+    background: var(--button); color: var(--button-text); font-weight: 600; font-size: 15px;
+    display: grid; place-items: center;
+  }
+
+  /* Requirements */
+  .reqs { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .reqs dl { margin: 0; }
+  .reqs dt { font-weight: 600; margin-top: 12px; }
+  .reqs dt:first-child { margin-top: 0; }
+  .reqs dd { margin: 2px 0 0; color: var(--muted); font-size: 16px; }
+
+  /* Pricing */
+  .demo { margin: 48px auto 0; max-width: 960px; }
+  .demo video { width: 100%; display: block; border-radius: 14px; box-shadow: 0 24px 60px rgba(0,0,0,.25); background: #000; }
+  .price-card { max-width: 520px; margin: 0 auto; text-align: center; padding: 40px 32px; }
+  .price-card .price { font-size: 52px; font-weight: 700; letter-spacing: -0.03em; margin: 8px 0 0; }
+  .price-card .per { color: var(--muted); margin: 0 0 24px; }
+  .price-card .was { color: var(--muted); font-size: 30px; font-weight: 500; margin-right: 6px; }
+  .price-card .badge {
+    display: inline-block; margin: 0; padding: 4px 12px; border-radius: 999px;
+    background: var(--accent-tint); color: var(--accent); font-size: 13px; font-weight: 600;
+  }
+  .price-card ul { list-style: none; padding: 0; margin: 0 0 28px; text-align: left; display: inline-block; }
+  .price-card li { padding: 6px 0 6px 28px; position: relative; color: var(--muted); }
+  .price-card li::before { content: "✓"; position: absolute; left: 0; color: #1f9d55; font-weight: 700; }
+  .price-card .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+  /* FAQ */
+  .faq { max-width: 760px; margin: 0 auto; }
+  details { border-top: 1px solid var(--line); padding: 18px 0; }
+  details:last-child { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; font-weight: 600; font-size: 18px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--muted); font-weight: 400; font-size: 24px; line-height: 1; }
+  details[open] summary::after { content: "−"; }
+  details p { color: var(--muted); margin: 12px 0 0; }
+
+  .privacy { display: grid; gap: 28px 40px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .privacy h3 { margin: 0 0 8px; font-size: 17px; }
+  .privacy p { margin: 0; color: var(--muted); }
+  footer { padding: 40px 0 56px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; }
+  footer p { margin: 0; }
+  /* The guide */
+  .article { max-width: 760px; margin: 0 auto; padding: 72px 24px 88px; }
+  .article .eyebrow { margin: 0 0 10px; }
+  .article h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.06; letter-spacing: -0.03em; margin: 0 0 18px; }
+  .article .lede { color: var(--muted); font-size: 21px; margin: 0 0 12px; }
+  .article .meta { color: var(--muted); font-size: 14px; margin: 0 0 40px; }
+  .article h2 { font-size: clamp(26px, 3.4vw, 34px); margin: 64px 0 14px; scroll-margin-top: 72px; }
+  .article h3 { font-size: 21px; margin: 32px 0 8px; letter-spacing: -0.01em; }
+  .article p, .article li { font-size: 18px; line-height: 1.6; }
+  .article li { margin: 6px 0; }
+  .article ol, .article ul { padding-left: 24px; }
+  .answer { background: var(--bg-alt); border-radius: 16px; padding: 22px 26px; margin: 0 0 8px; }
+  .answer p { margin: 0 0 10px; }
+  .answer ul { margin: 0; }
+  .toc { font-size: 16px; color: var(--muted); margin: 28px 0 0; }
+  .toc a { margin-right: 14px; white-space: nowrap; }
+  .facts { list-style: none; padding: 0 !important; margin: 12px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 24px; }
+  .facts li { font-size: 16px !important; color: var(--muted); margin: 0 !important; }
+  .facts li strong { color: var(--text, inherit); font-weight: 600; }
+  .option { border: 1px solid var(--line); border-radius: 16px; padding: 4px 26px 20px; margin: 22px 0; }
+  .option.ours { box-shadow: 0 0 0 2px var(--accent); border-color: transparent; }
+  .option h3 { margin-top: 22px; }
+  .table-wrap { overflow-x: auto; margin: 20px 0 0; }
+  .article table { border-collapse: collapse; width: 100%; font-size: 15px; min-width: 620px; }
+  .article th, .article td { text-align: left; vertical-align: top; padding: 11px 12px; border-bottom: 1px solid var(--line); }
+  .article thead th { font-size: 13px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+  .article tbody th { font-weight: 600; }
+  .note { font-size: 15px !important; color: var(--muted); }
+  .cta-box { text-align: center; background: var(--bg-alt); border-radius: 20px; padding: 36px 24px; margin: 64px 0 0; }
+  .cta-box h2 { margin: 0 0 10px; }
+  .cta-box p { color: var(--muted); margin: 0 0 22px; }
+  .cta-box .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  @media (max-width: 600px) { .facts { grid-template-columns: 1fr; } }
+  .guide-list { list-style: none; padding: 0 !important; margin: 24px 0 0; display: grid; gap: 14px; }
+  .guide-list li { margin: 0 !important; }
+  .guide-list a { display: block; border: 1px solid var(--line); border-radius: 16px; padding: 18px 22px; color: var(--text); }
+  .guide-list a:hover { text-decoration: none; border-color: var(--accent); }
+  .guide-list strong { display: block; font-size: 19px; color: var(--accent); margin-bottom: 4px; }
+  .guide-list span { color: var(--muted); font-size: 16px; }
+  .more { margin: 56px 0 0; }
+  .more h2 { font-size: 22px !important; margin: 0 0 6px !important; }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="17" rx="2" fill="#2ee6a6"/><rect x="13" y="22" width="6" height="5" fill="#86868b"/><rect x="9" y="26" width="14" height="2" rx="1" fill="#86868b"/></svg>
+      WireDisplay
+    </a>
+    <div class="links">
+      <a href="/#features">Features</a>
+      <a href="/#requirements">Requirements</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#faq">FAQ</a>
+    </div>
+    <a class="button cta" href="/#download">Download</a>
+  </div>
+</nav>
+
+<main class="article">
+  <p class="eyebrow">Guide</p>
+  <h1>Use a 2017 5K iMac as a monitor for your Mac</h1>
+  <p class="lede">The 2017 iMac has a lovely 5K screen but misses out twice: no Target Display Mode, and no AirPlay to Mac either. A cable still works.</p>
+  <p class="meta">Updated December 2026 · By the maker of WireDisplay.</p>
+
+  <div class="answer">
+    <p><strong>The short answer</strong></p>
+    <ul>
+      <li><strong>Target Display Mode:</strong> no, it never existed on 5K iMacs.</li>
+      <li><strong>AirPlay to Mac:</strong> no, Apple only lets iMacs from 2019 on receive it.</li>
+      <li><strong>What works:</strong> a Thunderbolt 3 cable and an app such as WireDisplay, or a driver-board conversion if you'll never use it as a computer again.</li>
+    </ul>
+  </div>
+
+  <h2>Is yours a 2017?</h2>
+  <p>Apple menu › <strong>About This Mac</strong> should say <em>iMac (Retina 5K, 27-inch, 2017)</em> (model iMac18,3). It's the first 5K iMac with Thunderbolt 3 (USB-C) ports, two of them, next to four USB-A ports and Ethernet. It runs up to macOS Ventura 13.</p>
+
+  <h2>Why AirPlay isn't an option</h2>
+  <p>macOS Monterey added AirPlay Receiver to Macs, but only to newer ones: for the iMac, 2019 and later (<a href="https://support.apple.com/guide/mac-help/mchleee00ec8/mac">Apple's list</a>). On a 2017 the setting simply isn't there.</p>
+
+  <h2>Using a Thunderbolt cable</h2>
+  <p>With WireDisplay installed on both Macs, your Mac sends its picture down a Thunderbolt cable and the iMac shows it full screen. On your Mac it's an ordinary display: extend, mirror, arrange, or make it the main one.</p>
+  <p>The 2017 is the first 5K iMac whose processor decodes 10-bit HEVC video in hardware, the format WireDisplay sends. That's what makes the picture sharp and smooth without the iMac working hard. The iMac's speakers, microphone and camera also become devices you can use from your Mac.</p>
+  <p class="note">We've tested most on a 2019 iMac, which decodes the same video. The 2017 meets every requirement; the free 14-day trial is the way to check on yours.</p>
+
+  <h2>Setting it up</h2>
+  
+  <ol>
+    <li><strong>On the iMac,</strong> install the free WireDisplay Receiver and allow the microphone, camera and Accessibility when its checklist asks. It opens full screen and waits for your Mac.</li>
+    <li><strong>On your Mac</strong> (macOS 14 Sonoma or later), install WireDisplay and allow Screen Recording and Accessibility.</li>
+    <li><strong>Connect the cable</strong> between a Thunderbolt port on each Mac: a Thunderbolt 3 or 4 cable, or a USB-C cable marked USB4 or 40 Gb/s. A gigabit Ethernet cable also works, with a little more compression.</li>
+    <li><strong>Click Connect</strong> in WireDisplay's menu bar menu. The iMac shows up in System Settings › Displays like any monitor; from then on it reconnects by itself.</li>
+    <li><strong>Choose how to use it:</strong> extend (a second screen), mirror, or make it the main display with the menu bar and Dock.</li>
+  </ol>
+
+  <h2>Questions</h2>
+  <h3>Does it need the latest macOS?</h3>
+  <p>No. The iMac needs macOS 12 Monterey or later; the 2017 runs up to Ventura, so it's covered. Your main Mac needs macOS 14 Sonoma or later.</p>
+  <h3>Is the 2017 worth using as a monitor, or should I sell it?</h3>
+  <p>Its screen is the same 5K, 500-nit P3 panel class Apple used until 2020, and a new 5K monitor costs far more than a used 2017 iMac sells for. If you already own one, using it as a display is usually worth more to you than selling it. More in <a href="/used-5k-imac-as-monitor/">a used 5K iMac as a cheap 5K monitor</a>.</p>
+
+  <div class="cta-box">
+    <h2>Try WireDisplay free for 14 days</h2>
+    <p>For 5K iMacs from Late 2015 to 2020, over one Thunderbolt cable. No account needed.</p>
+    <div class="actions">
+      <a class="button" href="https://github.com/tannusesquerdo/wire-display-releases/releases/latest/download/WireDisplay.pkg">Download for your Mac</a>
+      <a class="button secondary" href="https://github.com/tannusesquerdo/wire-display-releases/releases/latest/download/WireDisplay-Receiver.pkg">Download for the iMac (free)</a>
+      <a class="button secondary" href="/#requirements">Check the requirements</a>
+    </div>
+  </div>
+  <div class="more">
+    <h2>More guides</h2>
+    <ul class="guide-list">
+    <li><a href="/imac-as-monitor/"><strong>How to use a 5K iMac as a monitor for your Mac</strong><span>The four ways that work, compared: AirPlay, Luna Display, WireDisplay and a driver board.</span></a></li>
+    <li><a href="/imac-2019-as-monitor/"><strong>Use a 2019 5K iMac as a monitor for your Mac</strong><span>AirPlay or a Thunderbolt cable, with measured delay and frame rate.</span></a></li>
+    <li><a href="/imac-2020-as-monitor/"><strong>Use a 2020 5K iMac as a monitor for your Mac</strong><span>The last Intel iMac: AirPlay or a cable, and what to expect.</span></a></li>
+    <li><a href="/imac-2015-as-monitor/"><strong>Use a 2015 5K iMac as a monitor for your Mac</strong><span>Late 2015 works with a Thunderbolt 2 adapter; Mid 2015 doesn&#x27;t.</span></a></li>
+    <li><a href="/target-display-mode-5k-imac/"><strong>Target Display Mode on a 5K iMac: why it&#x27;s missing and what replaces it</strong><span>Which iMacs had it, why it ended, and today&#x27;s replacements.</span></a></li>
+    <li><a href="/used-5k-imac-as-monitor/"><strong>A used 5K iMac as a cheap 5K monitor</strong><span>Which years to buy, what to check, and how it compares to a new monitor.</span></a></li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>WireDisplay © 2026 Tannus Esquerdo</p>
+    <p>
+      <a href="/">Home</a>
+      &nbsp;·&nbsp;
+      <a href="/guides/">Guides</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/tannusesquerdo/wire-display-releases/releases">Release notes</a>
+      &nbsp;·&nbsp;
+      <a href="mailto:support@wiredisplay.app">Support</a>
+      &nbsp;·&nbsp;
+      <a href="/#privacy">Privacy</a>
+    </p>
+  </div>
+</footer>
+<script>
+  // Ad links carry utm_* tags. Keep them for this tab and pass them on to the checkout,
+  // where Polar saves them with the order, so a sale can be traced to the ad. Nothing else is stored.
+  const AD_TAGS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
+  const incoming = new URLSearchParams(location.search);
+  const adTags = AD_TAGS.filter((t) => incoming.get(t)).map((t) => [t, incoming.get(t)]);
+  if (adTags.length) sessionStorage.setItem("wd-ad-tags", JSON.stringify(adTags));
+</script>
+<!-- Cloudflare Web Analytics: page views only, no cookies, no personal data. -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "aca647bafcda4543877fd8e17e778354"}'></script>
+</body>
+</html>
